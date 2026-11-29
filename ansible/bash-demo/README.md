@@ -105,15 +105,6 @@ ansible-playbook site.yml -e app_port=9090 -e app_env=staging --diff
 
 ---
 
-## Resetting the Demo
-To wipe generated files and reset the workspace for another run (keeping `.venv/`, `README.md`, and `legacy_setup.sh`):
-
-```bash
-rm -rf ansible.cfg inventory.ini site.yml roles /tmp/demo-webapp
-```
-
----
-
 ## Running and Serving the Site
 
 The Ansible role deploys static files to `/tmp/demo-webapp/public/` and logs simulated reloads to `/tmp/demo-webapp/logs/reload.log`; it does not start a web server process on its own.
@@ -140,3 +131,13 @@ python3 -m http.server 9090 --directory /tmp/demo-webapp/public
 # Revert back to defaults (production / 8080)
 ansible-playbook site.yml --diff
 ```
+
+---
+
+## Resetting the Demo
+To wipe generated files and reset the workspace for another run (keeping `.venv/`, `README.md`, and `legacy_setup.sh`):
+
+```bash
+rm -rf ansible.cfg inventory.ini site.yml roles /tmp/demo-webapp
+```
+
