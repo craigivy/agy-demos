@@ -1,0 +1,4 @@
+# Ignore all generated demo files; only track README.md and this .gitignore
+*
+!README.md
+!.gitignore
