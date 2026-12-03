@@ -1,0 +1,4 @@
+# Ignore everything in this demo directory except README.md (and .gitignore itself)
+*
+!README.md
+!.gitignore
